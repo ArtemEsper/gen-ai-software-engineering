@@ -1,0 +1,25 @@
+{
+  "message_id": "eab9a4a2-d256-472e-9ca0-898e118f4bc9",
+  "timestamp": "2026-06-22T20:34:21.429793Z",
+  "source_agent": "fraud_detector",
+  "target_agent": "compliance_checker",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN001",
+    "timestamp": "2026-03-16T09:00:00Z",
+    "source_account": "ACC-1001",
+    "destination_account": "ACC-2001",
+    "amount": "1500.00",
+    "currency": "USD",
+    "transaction_type": "transfer",
+    "description": "Monthly rent payment",
+    "metadata": {
+      "channel": "online",
+      "country": "US"
+    },
+    "status": "validated",
+    "risk_score": 0,
+    "risk_level": "low",
+    "fraud_review_required": false
+  }
+}

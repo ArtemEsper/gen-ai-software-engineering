@@ -1,0 +1,25 @@
+{
+  "message_id": "96585d21-185f-4ee2-8c9d-3afd3b61fe93",
+  "timestamp": "2026-06-22T20:34:21.430485Z",
+  "source_agent": "fraud_detector",
+  "target_agent": "compliance_checker",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN005",
+    "timestamp": "2026-03-16T10:00:00Z",
+    "source_account": "ACC-1005",
+    "destination_account": "ACC-6600",
+    "amount": "75000.00",
+    "currency": "USD",
+    "transaction_type": "wire_transfer",
+    "description": "Property settlement",
+    "metadata": {
+      "channel": "branch",
+      "country": "US"
+    },
+    "status": "validated",
+    "risk_score": 40,
+    "risk_level": "medium",
+    "fraud_review_required": true
+  }
+}

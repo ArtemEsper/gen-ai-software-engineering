@@ -1,0 +1,30 @@
+{
+  "message_id": "6b88079d-2622-4b6b-b22f-7c7e6bc21478",
+  "timestamp": "2026-06-22T20:34:21.431683Z",
+  "source_agent": "compliance_checker",
+  "target_agent": "results",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN004",
+    "timestamp": "2026-03-16T02:47:00Z",
+    "source_account": "ACC-1004",
+    "destination_account": "ACC-5500",
+    "amount": "500.00",
+    "currency": "EUR",
+    "transaction_type": "transfer",
+    "description": "Invoice #4471",
+    "metadata": {
+      "channel": "api",
+      "country": "DE"
+    },
+    "status": "validated",
+    "risk_score": 30,
+    "risk_level": "medium",
+    "fraud_review_required": true,
+    "aml_review": false,
+    "compliance_notes": [
+      "cross-border transaction: origin country=DE"
+    ],
+    "final_status": "manual_review"
+  }
+}

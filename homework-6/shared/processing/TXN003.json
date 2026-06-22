@@ -1,0 +1,25 @@
+{
+  "message_id": "0f886684-802e-412b-9e52-80420f201190",
+  "timestamp": "2026-06-22T20:34:21.430155Z",
+  "source_agent": "fraud_detector",
+  "target_agent": "compliance_checker",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN003",
+    "timestamp": "2026-03-16T09:30:00Z",
+    "source_account": "ACC-1003",
+    "destination_account": "ACC-9999",
+    "amount": "9999.99",
+    "currency": "USD",
+    "transaction_type": "transfer",
+    "description": "Consulting payment",
+    "metadata": {
+      "channel": "online",
+      "country": "US"
+    },
+    "status": "validated",
+    "risk_score": 30,
+    "risk_level": "medium",
+    "fraud_review_required": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-06-22T20:34:21.432493Z",
+  "total": 8,
+  "settled": 2,
+  "manual_review": 4,
+  "rejected": 2,
+  "rejection_reasons": [
+    "TXN006: invalid ISO 4217 currency: XYZ",
+    "TXN007: amount must be positive"
+  ]
+}
