@@ -1,0 +1,24 @@
+{
+  "message_id": "ac3f4274-fc61-4007-a23c-eeb71687efb6",
+  "timestamp": "2026-06-22T20:34:21.428799Z",
+  "source_agent": "transaction_validator",
+  "target_agent": "results",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN006",
+    "timestamp": "2026-03-16T10:05:00Z",
+    "source_account": "ACC-1006",
+    "destination_account": "ACC-7700",
+    "amount": "200.00",
+    "currency": "XYZ",
+    "transaction_type": "transfer",
+    "description": "Test payment",
+    "metadata": {
+      "channel": "online",
+      "country": "US"
+    },
+    "status": "rejected",
+    "final_status": "rejected",
+    "rejection_reason": "invalid ISO 4217 currency: XYZ"
+  }
+}

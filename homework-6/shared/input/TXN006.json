@@ -1,0 +1,21 @@
+{
+  "message_id": "5ea4b761-5f3f-4405-9ad5-c4bb5ed67fe5",
+  "timestamp": "2026-06-22T20:34:21.417547Z",
+  "source_agent": "integrator",
+  "target_agent": "transaction_validator",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN006",
+    "timestamp": "2026-03-16T10:05:00Z",
+    "source_account": "ACC-1006",
+    "destination_account": "ACC-7700",
+    "amount": "200.00",
+    "currency": "XYZ",
+    "transaction_type": "transfer",
+    "description": "Test payment",
+    "metadata": {
+      "channel": "online",
+      "country": "US"
+    }
+  }
+}

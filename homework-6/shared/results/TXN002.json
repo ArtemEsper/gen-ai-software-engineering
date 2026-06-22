@@ -1,0 +1,30 @@
+{
+  "message_id": "61740c88-c146-4cee-a43c-5f736c6fa380",
+  "timestamp": "2026-06-22T20:34:21.431349Z",
+  "source_agent": "compliance_checker",
+  "target_agent": "results",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN002",
+    "timestamp": "2026-03-16T09:15:00Z",
+    "source_account": "ACC-1002",
+    "destination_account": "ACC-3001",
+    "amount": "25000.00",
+    "currency": "USD",
+    "transaction_type": "wire_transfer",
+    "description": "Equipment purchase",
+    "metadata": {
+      "channel": "branch",
+      "country": "US"
+    },
+    "status": "validated",
+    "risk_score": 40,
+    "risk_level": "medium",
+    "fraud_review_required": true,
+    "aml_review": true,
+    "compliance_notes": [
+      "AML review required: wire_transfer of 25000.00 exceeds threshold 10000"
+    ],
+    "final_status": "manual_review"
+  }
+}

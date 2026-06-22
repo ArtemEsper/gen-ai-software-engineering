@@ -1,0 +1,25 @@
+{
+  "message_id": "9ed8e72c-650d-4dca-b304-9b1333c0cba8",
+  "timestamp": "2026-06-22T20:34:21.429984Z",
+  "source_agent": "fraud_detector",
+  "target_agent": "compliance_checker",
+  "message_type": "transaction",
+  "data": {
+    "transaction_id": "TXN002",
+    "timestamp": "2026-03-16T09:15:00Z",
+    "source_account": "ACC-1002",
+    "destination_account": "ACC-3001",
+    "amount": "25000.00",
+    "currency": "USD",
+    "transaction_type": "wire_transfer",
+    "description": "Equipment purchase",
+    "metadata": {
+      "channel": "branch",
+      "country": "US"
+    },
+    "status": "validated",
+    "risk_score": 40,
+    "risk_level": "medium",
+    "fraud_review_required": true
+  }
+}
