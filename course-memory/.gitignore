@@ -1,0 +1,7 @@
+# Local vault — blobs stored here when MemPalace cloud is unavailable.
+# This directory is local-only and not tracked in git.
+# To share context across machines, re-run the mine/backfill scripts.
+vault/
+
+# Temp files from scripts
+/tmp/

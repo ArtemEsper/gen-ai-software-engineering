@@ -1,0 +1,1 @@
+fastmcp>=2.0.0  # tested with 3.4.2, requires Python 3.10+
