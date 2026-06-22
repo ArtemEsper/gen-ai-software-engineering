@@ -31,3 +31,6 @@ bash course-memory/scripts/05-search.sh "<query>"
 | `L-e8052ce6` | `hw1_convos` | hw1_convos: session-chunk-02-of-03 (7bced355-9379-4991-9c0d-18bc136ee605.jsonl) | 2026-04-23T20:41:50Z |
 | `L-622394b2` | `hw1_convos` | hw1_convos: session-chunk-03-of-03 (7bced355-9379-4991-9c0d-18bc136ee605.jsonl) | 2026-04-23T20:41:52Z |
 | `L-4c7d9123` | `hw5_repo` | hw5_repo: TASKS.md | 2026-06-22T10:50:17Z |
+| `L-d2b8f85d` | `hw5_repo` | hw5_repo: README.md | 2026-06-22T13:20:28Z |
+| `L-71d67656` | `hw5_repo` | hw5_repo: HOWTORUN.md | 2026-06-22T13:20:31Z |
+| `L-e9816310` | `hw5_repo` | hw5_repo: TASKS.md | 2026-06-22T13:20:32Z |
